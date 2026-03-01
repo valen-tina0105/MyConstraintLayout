@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">MyConstraintLayout</string>
+    <string name="placa">Placa del vehiculo: </string>
+    <string name="textoPlaca">Ingrese la placa</string>
+    <string name="tipo">Tipo de combustible: </string>
+    <string-array name="tipoCombustible">
+        <item>Gasolina corriente</item>
+        <item>Gasolina extra</item>
+        <item>ACPM(Diésel)</item>
+        <item>Gas natural vehicular</item>
+    </string-array>
+    <string name="cantidad">Cantidad(Galones): </string>
+    <string name="textoCantidad">Ingrese la cantidad</string>
+    <string name="precio">Precio por galon: </string>
+    <string name="textoPrecio">Ingrese el precio</string>
+    <string name="total">Total: 0$</string>
+    <string name="btnRegistrar">Registrar</string>
+</resources>
